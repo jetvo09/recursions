@@ -7,9 +7,9 @@ doll_two = {
 }
 # Expected output: 7
 
-def open_doll(doll_two):
-    if "inner_doll" in doll_two == None:
-        return doll_two.get("size")
-    elif int("size") in "inner_doll" > int("size") in doll_two:
-        return open_doll(doll_two)
+def open_doll(doll):
+    inner = doll.get("inner_doll")
+    if inner is None:
+        return doll.get("size")
+    return open_doll(inner)
 print(open_doll(doll_two))
