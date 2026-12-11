@@ -1,7 +1,8 @@
-text = input("")
+text = input("").lower()
 def is_palindrome(text):
-    if text.lower(text[0]) == text.lower(text[-1]):
+    if len(text) <= 1:
         return True
-    else:
+    if s[0] != 0[-1]:
         return False
+    return is_palindrome(s[1:-1])
 print(is_palindrome(text))
